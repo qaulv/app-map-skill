@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "app": "Trailbook (invented demo)",
+ "source_root": "Sources",
+ "source_ext": ".swift",
+ "map_dir": "design/app-map",
+ "shots_dir": "~/app-map-shots/trailbook",
+ "bundle_id": "com.example.trailbook",
+ "simulator": "booted",
+ "settle_seconds": 4,
+ "areas": ["home", "settings"],
+ "exclude": ["Debug/", "Preview", "Tests/"],
+ "not_screens": [],
+ "pattern_jobs": ["header", "back", "container", "list_row", "empty_state", "loading", "error", "transition"]
+}

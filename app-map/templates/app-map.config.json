@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "app": "Your App",
+ "source_root": "Sources",
+ "source_ext": ".swift",
+ "map_dir": "design/app-map",
+ "shots_dir": "~/app-map-shots/your-app",
+ "bundle_id": "com.example.yourapp",
+ "simulator": "booted",
+ "settle_seconds": 4,
+ "areas": ["home"],
+ "exclude": ["Debug/", "Preview", "Tests/"],
+ "not_screens": [],
+ "pattern_jobs": ["header", "back", "container", "list_row", "empty_state", "loading", "error", "transition"]
+}

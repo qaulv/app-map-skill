@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "heads": [],
+ "features": [
+  {
+   "id": "f-trip-log",
+   "name": "Trip log",
+   "area": "home",
+   "what": "Keep a list of trails you walked, with photos",
+   "screens": [
+    "home-001-root",
+    "home-002-new-trip",
+    "home-003-trip-detail",
+    "home-004-photo-viewer"
+   ],
+   "entry_points": [
+    "Trails tab",
+    "trailbook://new-trip"
+   ],
+   "services": []
+  }
+ ]
+}

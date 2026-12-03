@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "heads": [],
+ "patterns": {
+  "back": [
+   {
+    "variant": "none",
+    "count": 2,
+    "screens": [
+     "home-001-root",
+     "settings-001-hub"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "system-back",
+    "count": 2,
+    "screens": [
+     "home-003-trip-detail",
+     "settings-002-export"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "custom:text-close-top-right",
+    "count": 1,
+    "screens": [
+     "home-004-photo-viewer"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "toolbar-done",
+    "count": 1,
+    "screens": [
+     "home-002-new-trip"
+    ],
+    "defined_in": null,
+    "canonical": false
+   }
+  ],
+  "container": [
+   {
+    "variant": "none",
+    "count": 2,
+    "screens": [
+     "home-004-photo-viewer",
+     "settings-002-export"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "system-list",
+    "count": 2,
+    "screens": [
+     "home-001-root",
+     "settings-001-hub"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "custom:photo-scroll",
+    "count": 1,
+    "screens": [
+     "home-003-trip-detail"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "system-form",
+    "count": 1,
+    "screens": [
+     "home-002-new-trip"
+    ],
+    "defined_in": null,
+    "canonical": false
+   }
+  ],
+  "empty_state": [
+   {
+    "variant": "none",
+    "count": 6,
+    "screens": [
+     "home-001-root",
+     "home-002-new-trip",
+     "home-003-trip-detail",
+     "home-004-photo-viewer",
+     "settings-001-hub",
+     "settings-002-export"
+    ],
+    "defined_in": null,
+    "canonical": false
+   }
+  ],
+  "error": [
+   {
+    "variant": "none",
+    "count": 6,
+    "screens": [
+     "home-001-root",
+     "home-002-new-trip",
+     "home-003-trip-detail",
+     "home-004-photo-viewer",
+     "settings-001-hub",
+     "settings-002-export"
+    ],
+    "defined_in": null,
+    "canonical": false
+   }
+  ],
+  "header": [
+   {
+    "variant": "nav-title-inline",
+    "count": 3,
+    "screens": [
+     "home-002-new-trip",
+     "home-003-trip-detail",
+     "settings-002-export"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "nav-title-large",
+    "count": 2,
+    "screens": [
+     "home-001-root",
+     "settings-001-hub"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "none",
+    "count": 1,
+    "screens": [
+     "home-004-photo-viewer"
+    ],
+    "defined_in": null,
+    "canonical": false
+   }
+  ],
+  "list_row": [
+   {
+    "variant": "none",
+    "count": 4,
+    "screens": [
+     "home-002-new-trip",
+     "home-003-trip-detail",
+     "home-004-photo-viewer",
+     "settings-002-export"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "system-row",
+    "count": 2,
+    "screens": [
+     "home-001-root",
+     "settings-001-hub"
+    ],
+    "defined_in": null,
+    "canonical": false
+   }
+  ],
+  "loading": [
+   {
+    "variant": "none",
+    "count": 5,
+    "screens": [
+     "home-001-root",
+     "home-002-new-trip",
+     "home-004-photo-viewer",
+     "settings-001-hub",
+     "settings-002-export"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "system-spinner",
+    "count": 1,
+    "screens": [
+     "home-003-trip-detail"
+    ],
+    "defined_in": null,
+    "canonical": false
+   }
+  ],
+  "transition": [
+   {
+    "variant": "none",
+    "count": 2,
+    "screens": [
+     "home-001-root",
+     "settings-001-hub"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "push-default",
+    "count": 2,
+    "screens": [
+     "home-003-trip-detail",
+     "settings-002-export"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "cover-default",
+    "count": 1,
+    "screens": [
+     "home-004-photo-viewer"
+    ],
+    "defined_in": null,
+    "canonical": false
+   },
+   {
+    "variant": "sheet-default",
+    "count": 1,
+    "screens": [
+     "home-002-new-trip"
+    ],
+    "defined_in": null,
+    "canonical": false
+   }
+  ]
+ }
+}

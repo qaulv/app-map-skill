@@ -1,0 +1,339 @@
+{
+ "schema": 1,
+ "heads": [],
+ "screens": [
+  {
+   "id": "home-001-root",
+   "name": "Trails",
+   "area": "home",
+   "kind": "tab-root",
+   "view": "HomeView",
+   "source": [
+    "Views/Home/HomeView.swift"
+   ],
+   "parent": null,
+   "entry": "App launch, Trails tab",
+   "presented_at": "Views/Home/RootTabView.swift:7",
+   "route": {
+    "launch_args": [
+     "--demo-data"
+    ],
+    "deep_link": null,
+    "taps": []
+   },
+   "taps_from_home": 0,
+   "states": [
+    "populated",
+    "empty"
+   ],
+   "job": "See my trips",
+   "patterns": {
+    "header": "nav-title-large",
+    "back": "none",
+    "container": "system-list",
+    "list_row": "system-row",
+    "empty_state": "none",
+    "loading": "none",
+    "error": "none",
+    "transition": "none"
+   },
+   "status": "captured",
+   "captured_head": "demo0001",
+   "proposed_verdict": {
+    "verdict": "keep",
+    "into": null,
+    "reason": "Tab root, one job",
+    "by": "agent 2026-01-10"
+   },
+   "verdict": null,
+   "notes": ""
+  },
+  {
+   "id": "home-002-new-trip",
+   "name": "New trip",
+   "area": "home",
+   "kind": "sheet",
+   "view": "NewTripSheet",
+   "source": [
+    "Views/Home/NewTripSheet.swift"
+   ],
+   "parent": "home-001-root",
+   "entry": "Trails → New",
+   "presented_at": "Views/Home/HomeView.swift:20",
+   "route": {
+    "launch_args": [
+     "--demo-data"
+    ],
+    "deep_link": "trailbook://new-trip",
+    "taps": []
+   },
+   "taps_from_home": 1,
+   "states": [
+    "empty"
+   ],
+   "job": "Start logging a trip",
+   "patterns": {
+    "header": "nav-title-inline",
+    "back": "toolbar-done",
+    "container": "system-form",
+    "list_row": "none",
+    "empty_state": "none",
+    "loading": "none",
+    "error": "none",
+    "transition": "sheet-default"
+   },
+   "status": "pending",
+   "captured_head": null,
+   "proposed_verdict": {
+    "verdict": "keep",
+    "into": null,
+    "reason": "One field, one tap from home",
+    "by": "agent 2026-01-10"
+   },
+   "verdict": null,
+   "notes": ""
+  },
+  {
+   "id": "home-003-trip-detail",
+   "name": "Trip detail",
+   "area": "home",
+   "kind": "push",
+   "view": "TripDetailView",
+   "source": [
+    "Views/Trips/TripDetailView.swift"
+   ],
+   "parent": "home-001-root",
+   "entry": "Trails → trip row",
+   "presented_at": "Views/Home/HomeView.swift:9",
+   "route": {
+    "launch_args": [
+     "--demo-data"
+    ],
+    "deep_link": null,
+    "taps": [
+     {
+      "id": "home_trip_row_1",
+      "label": "Ridge Loop"
+     }
+    ]
+   },
+   "taps_from_home": 1,
+   "states": [
+    "populated",
+    "loading"
+   ],
+   "job": "Read one trip",
+   "loading_blocks": true,
+   "patterns": {
+    "header": "nav-title-inline",
+    "back": "system-back",
+    "container": "custom:photo-scroll",
+    "list_row": "none",
+    "empty_state": "none",
+    "loading": "system-spinner",
+    "error": "none",
+    "transition": "push-default"
+   },
+   "status": "pending",
+   "captured_head": null,
+   "proposed_verdict": {
+    "verdict": "keep",
+    "into": null,
+    "reason": "Core job; spinner blocks the page (fix in loading wave)",
+    "by": "agent 2026-01-10"
+   },
+   "verdict": null,
+   "notes": ""
+  },
+  {
+   "id": "home-004-photo-viewer",
+   "name": "Photo viewer",
+   "area": "home",
+   "kind": "cover",
+   "view": "PhotoViewer",
+   "source": [
+    "Views/Trips/TripDetailView.swift"
+   ],
+   "parent": "home-003-trip-detail",
+   "entry": "Trip detail → photo",
+   "presented_at": "Views/Trips/TripDetailView.swift:14",
+   "route": {
+    "launch_args": [
+     "--demo-data"
+    ],
+    "deep_link": null,
+    "taps": [
+     {
+      "id": "home_trip_row_1",
+      "label": "Ridge Loop"
+     },
+     {
+      "id": null,
+      "label": "first photo"
+     }
+    ]
+   },
+   "taps_from_home": 2,
+   "states": [
+    "populated"
+   ],
+   "job": "See a photo full screen",
+   "patterns": {
+    "header": "none",
+    "back": "custom:text-close-top-right",
+    "container": "none",
+    "list_row": "none",
+    "empty_state": "none",
+    "loading": "none",
+    "error": "none",
+    "transition": "cover-default"
+   },
+   "status": "pending",
+   "captured_head": null,
+   "proposed_verdict": {
+    "verdict": "merge",
+    "into": "home-003-trip-detail",
+    "reason": "Second close style in the app; zoom in place instead of a cover",
+    "by": "agent 2026-01-10"
+   },
+   "verdict": null,
+   "notes": ""
+  },
+  {
+   "id": "settings-001-hub",
+   "name": "Settings",
+   "area": "settings",
+   "kind": "tab-root",
+   "view": "SettingsView",
+   "source": [
+    "Views/Settings/SettingsView.swift"
+   ],
+   "parent": null,
+   "entry": "Settings tab",
+   "presented_at": "Views/Home/RootTabView.swift:8",
+   "route": {
+    "launch_args": [
+     "--demo-data",
+     "--demo-tab=1"
+    ],
+    "deep_link": null,
+    "taps": []
+   },
+   "taps_from_home": 1,
+   "states": [
+    "populated"
+   ],
+   "job": "Change how the app works",
+   "patterns": {
+    "header": "nav-title-large",
+    "back": "none",
+    "container": "system-list",
+    "list_row": "system-row",
+    "empty_state": "none",
+    "loading": "none",
+    "error": "none",
+    "transition": "none"
+   },
+   "status": "captured",
+   "captured_head": "demo0001",
+   "proposed_verdict": {
+    "verdict": "keep",
+    "into": null,
+    "reason": "Tab root",
+    "by": "agent 2026-01-10"
+   },
+   "verdict": null,
+   "notes": ""
+  },
+  {
+   "id": "settings-002-export",
+   "name": "Export",
+   "area": "settings",
+   "kind": "push",
+   "view": "ExportView",
+   "source": [
+    "Views/Settings/SettingsView.swift"
+   ],
+   "parent": "settings-001-hub",
+   "entry": "Settings → Export trips",
+   "presented_at": "Views/Settings/SettingsView.swift:7",
+   "route": {
+    "launch_args": [
+     "--demo-data",
+     "--demo-tab=1"
+    ],
+    "deep_link": null,
+    "taps": [
+     {
+      "id": "settings_export",
+      "label": "Export trips"
+     }
+    ]
+   },
+   "taps_from_home": 2,
+   "states": [
+    "populated"
+   ],
+   "job": "Get my trips out as GPX",
+   "patterns": {
+    "header": "nav-title-inline",
+    "back": "system-back",
+    "container": "none",
+    "list_row": "none",
+    "empty_state": "none",
+    "loading": "none",
+    "error": "none",
+    "transition": "push-default"
+   },
+   "status": "pending",
+   "captured_head": null,
+   "proposed_verdict": {
+    "verdict": "hide",
+    "into": null,
+    "reason": "Used by almost nobody; move behind a row in Trip detail",
+    "by": "agent 2026-01-10"
+   },
+   "verdict": null,
+   "notes": ""
+  },
+  {
+   "id": "settings-003-paywall",
+   "name": "Paywall",
+   "area": "settings",
+   "kind": "sheet",
+   "view": "PaywallView",
+   "source": [
+    "Views/Paywall/PaywallView.swift"
+   ],
+   "parent": "settings-001-hub",
+   "entry": "Settings → Upgrade",
+   "presented_at": "Views/Settings/SettingsView.swift:11",
+   "route": {
+    "launch_args": [],
+    "deep_link": null,
+    "taps": []
+   },
+   "taps_from_home": 2,
+   "states": [
+    "populated"
+   ],
+   "job": "Upgrade",
+   "patterns": {
+    "header": "none",
+    "back": "drag-to-dismiss-only",
+    "container": "none",
+    "list_row": "none",
+    "empty_state": "none",
+    "loading": "none",
+    "error": "none",
+    "transition": "sheet-default"
+   },
+   "status": "unreachable",
+   "unreachable_reason": "Purchases are off in beta builds",
+   "captured_head": null,
+   "proposed_verdict": null,
+   "verdict": null,
+   "notes": ""
+  }
+ ]
+}
